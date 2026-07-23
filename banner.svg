@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220" role="img" aria-label="Mike Anderson - Biomed to CS and Stats, shipping tools people use">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F2027"/>
+      <stop offset="50%" stop-color="#203A43"/>
+      <stop offset="100%" stop-color="#2C5364"/>
+    </linearGradient>
+    <linearGradient id="wave1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3ECF8E" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#3ECF8E" stop-opacity="0.04"/>
+    </linearGradient>
+    <linearGradient id="wave2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.10"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3ECF8E"/>
+      <stop offset="100%" stop-color="#2C5364" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="220" fill="url(#bg)"/>
+
+  <path d="M0,150 C180,110 320,190 520,158 C720,126 880,178 1060,146 C1120,135 1170,142 1200,138 L1200,220 L0,220 Z" fill="url(#wave2)"/>
+  <path d="M0,178 C200,146 340,208 560,182 C780,156 920,200 1100,174 C1140,168 1180,172 1200,170 L1200,220 L0,220 Z" fill="url(#wave1)"/>
+
+  <circle cx="1055" cy="60" r="2.5" fill="#3ECF8E" opacity="0.55"/>
+  <circle cx="1100" cy="92" r="1.8" fill="#ffffff" opacity="0.30"/>
+  <circle cx="1015" cy="104" r="1.6" fill="#3ECF8E" opacity="0.35"/>
+  <circle cx="140" cy="52" r="1.8" fill="#ffffff" opacity="0.22"/>
+
+  <text x="600" y="96"
+        font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif"
+        font-size="62" font-weight="700" fill="#ffffff"
+        text-anchor="middle" letter-spacing="1">Mike Anderson</text>
+
+  <rect x="520" y="118" width="160" height="3" rx="1.5" fill="url(#accent)"/>
+
+  <text x="600" y="156"
+        font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif"
+        font-size="19" font-weight="400" fill="#C6D4DC"
+        text-anchor="middle" letter-spacing="0.4">Biomed &#8594; CS &amp; Stats &#8594; shipping tools people actually use</text>
+</svg>
