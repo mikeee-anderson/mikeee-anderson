@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Mike%20Anderson&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Biomed%20dropout%20→%20CS%20%26%20Stats%20→%20shipping%20tools%20people%20actually%20use&descAlignY=55&descSize=16" />
+<img src="banner.svg" alt="Mike Anderson — Biomed to CS & Stats, shipping tools people actually use" width="100%" />
 
 <a href="https://www.linkedin.com/in/mikeee-anderson"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="mailto:mike.anderson66@icloud.com"><img src="https://img.shields.io/badge/Email-2C5364?style=for-the-badge&logo=maildotru&logoColor=white" /></a>
