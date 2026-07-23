@@ -118,20 +118,14 @@ Capstone lands end of 2026.
 
 ---
 
-<div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=mikeee-anderson&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=3ECF8E&icon_color=3ECF8E" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mikeee-anderson&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=3ECF8E" height="165" />
 
-</div>
-
----
 
 ## Off the clock
 
-🏍️ **UOA Motorbike Club** — the commute that became a stats project
-🏋️ **UOA Strength Society** — the training that became an app
-💻 **WDCC** (Web Development Consulting Club) & **UOACS** — the people who make me a better engineer
+- 🏍️ **UOA Motorbike Club** — the commute that became a stats project
+- 🏋️ **UOA Strength Society** — the training that became an app
+- 💻 **WDCC** (Web Development Consulting Club) & **UOACS** — the people who make me a better engineer
 
 There's a pattern there. Most of what I build starts as something I was already doing and got annoyed with.
 
@@ -146,6 +140,5 @@ I can talk to your customers *and* ship your code. That combination is rarer tha
 <a href="https://www.linkedin.com/in/mikeee-anderson"><img src="https://img.shields.io/badge/Let's_talk-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="mailto:mike.anderson66@icloud.com"><img src="https://img.shields.io/badge/Email_me-2C5364?style=for-the-badge&logo=maildotru&logoColor=white" /></a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=120&section=footer" />
 
 </div>
